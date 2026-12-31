@@ -120,12 +120,28 @@ tr:nth-child(even) td{background:rgba(124,58,237,0.02)}
   .nav-links a[href="/contact.html"]{display:none}
 }
 #ezPrivacyCenter{bottom:14px !important;opacity:.75}
+.y27{position:relative;background:linear-gradient(90deg,#3730a3,#4f46e5 55%,#6d28d9);animation:y27in .45s ease-out both}
+.y27[hidden]{display:none}
+.y27 a{display:flex;align-items:center;justify-content:center;gap:10px 18px;min-height:60px;padding:10px 56px;color:#fff;text-decoration:none;border:0;font:600 17px/1.3 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.y27 a b{font-weight:800}
+.y27 a span{flex:none;background:#fff;color:#3730a3;font-weight:800;font-size:15px;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.y27 a:hover span{background:#e0e7ff}
+.y27 a:focus-visible,.y27 button:focus-visible{outline:3px solid #fff;outline-offset:-4px}
+.y27 button{position:absolute;top:0;right:0;width:48px;height:100%;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;color:#fff;font:400 26px/1 system-ui,sans-serif;cursor:pointer}
+@keyframes y27in{from{transform:translateY(-100%)}to{transform:none}}
+@media(max-width:560px){.y27 a{justify-content:space-between;padding:10px 48px 10px 16px;font-size:15px}.y27 a span{font-size:14px;padding:9px 13px}}
+@media(max-width:359px){.y27 a{gap:8px;padding:8px 42px 8px 12px;font-size:14px}.y27 a span{font-size:13px;padding:8px 10px}.y27 button{width:42px}}
+@media(prefers-reduced-motion:reduce){.y27{animation:none}}
 /* site:end */
 </style>
 <script type="application/ld+json" data-ld="article">{"@context":"https://schema.org","@type":"Article","headline":"Φορολογική κλίμακα 2026: οι νέοι συντελεστές για οικογένειες με παιδιά και για νέους","description":"Η νέα κλίμακα φόρου 2026: 9% έως 10.000 €, μικρότεροι συντελεστές ανά παιδί, 0% για νέους έως 25. Φόρος και καθαρά σε σύγκριση με το 2025.","datePublished":"2026-10-26","dateModified":"2026-10-26","inLanguage":"el","mainEntityOfPage":"https://misthos2026.gr/articles/forologiki-klimaka-2026.html","image":"https://misthos2026.gr/og-image.jpg","author":{"@type":"Organization","name":"misthos2026.gr","url":"https://misthos2026.gr/"},"publisher":{"@type":"Organization","@id":"https://misthos2026.gr/#org","name":"misthos2026.gr","url":"https://misthos2026.gr/","logo":{"@type":"ImageObject","url":"https://misthos2026.gr/favicon-512.png"}}}</script>
 <script type="application/ld+json" data-ld="article">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ισχύει η νέα κλίμακα και για τους δημοσίους υπαλλήλους;","acceptedAnswer":{"@type":"Answer","text":"Ναι. Η κλίμακα είναι κοινή για μισθωτούς ιδιωτικού και δημόσιου τομέα και για συνταξιούχους. Στο Δημόσιο ο ετήσιος φόρος απλώς μοιράζεται σε 12 μισθούς αντί για 14."}},{"@type":"Question","name":"Από πότε φάνηκε η μείωση στη μισθοδοσία;","acceptedAnswer":{"@type":"Answer","text":"Από τον Ιανουάριο 2026, με μικρότερη μηνιαία παρακράτηση φόρου, αρκεί ο εργοδότης να έχει τον σωστό αριθμό εξαρτώμενων παιδιών στα στοιχεία σου. Αν δεν τον είχε, η διαφορά επιστρέφεται με την εκκαθάριση της φορολογικής δήλωσης."}},{"@type":"Question","name":"Ποια παιδιά μετράνε;","acceptedAnswer":{"@type":"Answer","text":"Μόνο όσα είναι εξαρτώμενα σύμφωνα με το άρθρο 11 ΚΦΕ και δηλώνονται στη φορολογική σου δήλωση. Ένα παιδί που δουλεύει και έχει δικό του εισόδημα πάνω από το όριο δεν μετράει."}},{"@type":"Question","name":"Θα αλλάξει ξανά η κλίμακα το 2027;","acceptedAnswer":{"@type":"Answer","text":"Έχει ανακοινωθεί ότι από το 2027 και οι τρίτεκνοι θα έχουν 0% στα πρώτα 20.000 €. Αναλυτικά, με πίνακες ανά μισθό, στο misthos2027.gr."}}]}</script>
 </head>
 <body>
+<!-- y27:start -->
+<div class="y27" id="y27" role="region" aria-label="Υπολογιστής 2027"><a href="https://misthos2027.gr/"><div><b>Μισθός 2027:</b> δες τα νέα καθαρά σου</div><span>Πάμε στο 2027 →</span></a><button type="button" aria-label="Κλείσιμο">×</button></div>
+<script>(function(b){try{b.hidden=sessionStorage.getItem('y27')==='1'}catch(e){}b.querySelector('button').onclick=function(){b.hidden=true;try{sessionStorage.setItem('y27','1')}catch(e){}}})(document.getElementById('y27'))</script>
+<!-- y27:end -->
 <header class="site-header">
   <div class="header-inner">
     <a href="/" class="logo">
